@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trex IPTV - Non-Stop Premium Entertainment</title>
+    <title>VibeCast IPTV - Non-Stop Premium Entertainment</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -24,19 +24,19 @@
     </script>
     <style>
         :root {
-            /* Trex IPTV Brand palette (tuned to logo-inspired vibrant neon feel) */
-            --primary: #31D97A; /* Neon Green - primary accents, buttons */
-            --secondary: #0FD1FF; /* Electric Cyan - gradients, hovers */
-            --accent: #24B04C; /* Deep Green - CTA emphasis */
+            /* VibeCast IPTV Brand palette (vibrant purple and cyan theme) */
+            --primary: #8B5CF6; /* Vibrant Purple - primary accents, buttons */
+            --secondary: #06B6D4; /* Electric Cyan - gradients, hovers */
+            --accent: #A855F7; /* Bright Purple - CTA emphasis */
             --dark: #050816; /* Deep Space - header, footer, backgrounds */
             --background: #020617; /* Near-black - main page background */
             --light-bg: #020C1B; /* Dark section contrast */
             --text-dark: #020617; /* Dark text for light/white sections */
             --text-muted: #64748B; /* Muted text color */
             /* RGB values for alpha transparency */
-            --primary-r: 243; --primary-g: 112; --primary-b: 33;
-            --secondary-r: 253; --secondary-g: 184; --secondary-b: 19;
-            --accent-r: 233; --accent-g: 78; --accent-b: 27;
+            --primary-r: 139; --primary-g: 92; --primary-b: 246;
+            --secondary-r: 6; --secondary-g: 182; --secondary-b: 212;
+            --accent-r: 168; --accent-g: 85; --accent-b: 247;
             --dark-r: 12; --dark-g: 34; --dark-b: 51;
         }
         .hero-gradient {
@@ -82,7 +82,10 @@
         .bg-light-brand { background-color: var(--light-bg); }
         .navy-bg { background-color: var(--dark); }
         .light-section .text-white { color: var(--text-dark) !important; }
-        .light-section .text-gray-400, .light-section .text-gray-300 { color: var(--text-dark) !important; }
+        .light-section .text-gray-400, .light-section .text-gray-300 { color: var(--text-dark) !important; opacity: 0.8; }
+        .light-section .text-yellow-400 { color: #F59E0B !important; }
+        .light-section .primary-border { border-color: var(--primary) !important; }
+        .light-section .primary-border.text-white { color: var(--primary) !important; }
         .icon-muted { color: var(--text-muted); }
         .divider-muted { border-color: var(--text-muted) !important; }
         /* Brand helper utilities */
@@ -131,8 +134,8 @@
     <nav class="relative z-50 px-6 py-6 navy-bg backdrop-blur-sm">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
             <div class="flex items-center space-x-3">
-                <img src="assets/images/logos/photo_5983226061849824096_y.jpg" alt="Trex IPTV Logo" class="w-12 h-12 rounded-lg object-cover">
-                <span class="text-3xl font-bold text-white">Trex IPTV</span>
+                <img src="assets/images/logos/photo_6017053894288018356_y.jpg" alt="VibeCast IPTV Logo" class="w-12 h-12 rounded-lg object-cover">
+                <span class="text-3xl font-bold text-white">VibeCast IPTV</span>
             </div>
             
             <div class="flex items-center space-x-2 md:space-x-4 ml-4 sm:ml-6 md:ml-0">
@@ -142,7 +145,7 @@
                 <a href="#" onclick="return false;" aria-label="Signal" class="w-8 h-8 md:w-9 md:h-9 rounded-full border brand-outline-50 flex items-center justify-center hover:brand-bg-10 shrink-0">
                     <img src="./assets/images/icons/signal_app_icon-removebg-preview.png" alt="Signal" class="w-4 h-4 md:w-5 md:h-5 object-contain"/>
                 </a>
-                <a href="#" onclick="return false;" aria-label="Telegram" class="w-8 h-8 md:w-9 md:h-9 rounded-full border brand-outline-50 flex items-center justify-center hover:brand-bg-10 shrink-0">
+                <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-8 h-8 md:w-9 md:h-9 rounded-full border brand-outline-50 flex items-center justify-center hover:brand-bg-10 shrink-0">
                     <img src="./assets/images/icons/Telegram-icon-removebg-preview.png" alt="Telegram" class="w-4 h-4 md:w-5 md:h-5 object-contain"/>
                 </a>
             </div>
@@ -168,7 +171,7 @@
         <!-- Content -->
         <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
             <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
-                Trex IPTV:
+                VibeCast IPTV:
                 <br>
                 Unlimited Movies, Series & Live TV
                 <br>
@@ -180,7 +183,7 @@
             </p>
             
             <div class="flex justify-center">
-                <a href="#" onclick="return false;" class="primary-gradient hover:shadow-lg hover:brand-shadow-25 text-white px-10 py-4 rounded-lg text-lg font-bold transition-all transform hover:scale-105 shadow-2xl flex items-center space-x-3 primary-glow">
+                <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-gradient hover:shadow-lg hover:brand-shadow-25 text-white px-10 py-4 rounded-lg text-lg font-bold transition-all transform hover:scale-105 shadow-2xl flex items-center space-x-3 primary-glow">
                     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                         <path d="M8 5v10l8-5-8-5z"/>
                     </svg>
@@ -189,7 +192,7 @@
             </div>
             
             <div class="mt-12">
-                <p class="text-lg primary-text font-semibold mb-3">Top quality streaming at Trex IPTV prices.</p>
+                <p class="text-lg primary-text font-semibold mb-3">Top quality streaming at VibeCast IPTV prices.</p>
                 <p class="text-gray-300 max-w-xl mx-auto text-sm">
                     Do you have questions or want more info? We are always ready to help you quickly and personally ✓
                 </p>
@@ -287,8 +290,8 @@
         <div class="absolute inset-0 -z-10 bg-cover bg-center" style="background-image: url('assets/images/overlays/free-iptv-featured-image.webp');"></div>
         <!-- Dark + green tint overlay (aligned with hero style) -->
         <div class="absolute inset-0 -z-10 bg-black/60"></div>
-        <div class="absolute top-0 left-0 -z-10 w-1/3 h-full bg-gradient-to-r from-orange-900/20 to-transparent"></div>
-        <div class="absolute top-0 right-0 -z-10 w-1/3 h-full bg-gradient-to-l from-orange-900/20 to-transparent"></div>
+        <div class="absolute top-0 left-0 -z-10 w-1/3 h-full bg-gradient-to-r from-purple-900/20 to-transparent"></div>
+        <div class="absolute top-0 right-0 -z-10 w-1/3 h-full bg-gradient-to-l from-purple-900/20 to-transparent"></div>
         <div class="absolute bottom-0 left-0 -z-10 w-full h-1/3 bg-gradient-to-t from-black/70 to-transparent"></div>
 
         <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 items-center justify-center">
@@ -317,7 +320,7 @@
                 </div>
 
                 <div class="mt-8 flex justify-center">
-                    <a href="#" onclick="return false;" class="primary-gradient hover:shadow-lg hover:brand-shadow-25 text-white font-semibold px-6 py-3 rounded-xl primary-glow inline-block">Get Started Today</a>
+                    <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-gradient hover:shadow-lg hover:brand-shadow-25 text-white font-semibold px-6 py-3 rounded-xl primary-glow inline-block">Get Started Today</a>
                 </div>
             </div>
 
@@ -336,7 +339,7 @@
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center place-items-center justify-items-center">
                 <div>
                     <div class="text-4xl md:text-5xl font-extrabold primary-text mb-2">10K+</div>
-                    <div class="text-gray-400 text-sm md:text-base">Happy Trex IPTV Viewers</div>
+                    <div class="text-gray-400 text-sm md:text-base">Happy VibeCast IPTV Viewers</div>
                 </div>
                 <div>
                     <div class="text-4xl md:text-5xl font-extrabold primary-text mb-2">25K+</div>
@@ -378,7 +381,7 @@
                     <h3 class="text-xl font-semibold text-white">Premium Subscription</h3>
                     <p class="text-gray-400 mt-3">Full access to our entertainment library with unlimited streaming subscriptions</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="#" onclick="return false;" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-orange-500/10 transition inline-block">Learn More</a>
+                        <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-purple-500/10 transition inline-block">Learn More</a>
                     </div>
                 </div>
 
@@ -390,7 +393,7 @@
                     <h3 class="text-xl font-semibold text-white">Panel Provision</h3>
                     <p class="text-gray-400 mt-3">Complete streaming panel solutions for businesses and resellers</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="#" onclick="return false;" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-orange-500/10 transition inline-block">Explore</a>
+                        <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-purple-500/10 transition inline-block">Explore</a>
                     </div>
                 </div>
 
@@ -402,7 +405,7 @@
                     <h3 class="text-xl font-semibold text-white">Credit System</h3>
                     <p class="text-gray-400 mt-3">Flexible payment options with our digital credit system</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="#" onclick="return false;" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-orange-500/10 transition inline-block">Get Credits</a>
+                        <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-purple-500/10 transition inline-block">Get Credits</a>
                     </div>
                 </div>
 
@@ -414,21 +417,21 @@
                     <h3 class="text-xl font-semibold text-white">Rebrand Services</h3>
                     <p class="text-gray-400 mt-3">Personalized streaming experience with your own custom branding</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="#" onclick="return false;" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-orange-500/10 transition inline-block">Customize</a>
+                        <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-border text-white px-5 py-2 rounded-lg hover:bg-purple-500/10 transition inline-block">Customize</a>
             </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Why Trex IPTV -->
+    <!-- Why VibeCast IPTV -->
     <section class="px-6 py-14 bg-dark-brand">
         <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
             <div>
-                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Why Trex IPTV?</h2>
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Why VibeCast IPTV?</h2>
                 <p class="text-lg text-gray-300 mb-6">
-                    Trex IPTV combines premium servers, a massive content library, and friendly support
-                    so you never have to worry about buffering, black screens, or missing your team’s big game.
+                    VibeCast IPTV combines premium servers, a massive content library, and friendly support
+                    so you never have to worry about buffering, black screens, or missing your team's big game.
                 </p>
                 <div class="space-y-4">
                     <div class="flex items-start gap-3">
@@ -455,9 +458,9 @@
                 </div>
             </div>
             <div class="streaming-card rounded-2xl p-8">
-                <h3 class="text-2xl font-bold text-white mb-4">How Trex IPTV Works</h3>
+                <h3 class="text-2xl font-bold text-white mb-4">How VibeCast IPTV Works</h3>
                 <ol class="space-y-4 text-gray-300 text-sm">
-                    <li><span class="primary-text font-semibold">1.</span> Choose your plan and contact us via WhatsApp.</li>
+                    <li><span class="primary-text font-semibold">1.</span> Choose your plan and contact us via Telegram.</li>
                     <li><span class="primary-text font-semibold">2.</span> Receive your login details and step‑by‑step setup guide.</li>
                     <li><span class="primary-text font-semibold">3.</span> Start watching instantly on Smart TV, mobile, desktop and more.</li>
                 </ol>
@@ -497,7 +500,7 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 place-items-center justify-items-center">
                 <div class="streaming-card rounded-2xl p-8 w-full max-w-xl relative">
-                    <div class="absolute inset-0 rounded-2xl pointer-events-none" style="box-shadow: inset 0 0 0 1px rgba(243,112,33,0.25)"></div>
+                    <div class="absolute inset-0 rounded-2xl pointer-events-none" style="box-shadow: inset 0 0 0 1px rgba(139,92,246,0.25)"></div>
                     <div class="flex items-center gap-4">
                         <img src="assets/images/testimonials/sahrah.webp" alt="Sahrah Johnson" class="w-12 h-12 rounded-full object-cover" loading="lazy" decoding="async" srcset="assets/images/testimonials/sahrah.webp 1x, assets/images/testimonials/sahrah.webp 2x" sizes="48px"/>
                         <div>
@@ -509,7 +512,7 @@
                 </div>
 
                 <div class="streaming-card rounded-2xl p-8 w-full max-w-xl relative">
-                    <div class="absolute inset-0 rounded-2xl pointer-events-none" style="box-shadow: inset 0 0 0 1px rgba(243,112,33,0.25)"></div>
+                    <div class="absolute inset-0 rounded-2xl pointer-events-none" style="box-shadow: inset 0 0 0 1px rgba(139,92,246,0.25)"></div>
                     <div class="flex items-center gap-4">
                         <img src="assets/images/testimonials/mike.jpg" alt="Mike Chen" class="w-12 h-12 rounded-full object-cover" loading="lazy" decoding="async" srcset="assets/images/testimonials/mike.jpg 1x, assets/images/testimonials/mike.jpg 2x" sizes="48px"/>
                         <div>
@@ -521,7 +524,7 @@
                 </div>
 
                 <div class="streaming-card rounded-2xl p-8 w-full max-w-xl relative">
-                    <div class="absolute inset-0 rounded-2xl pointer-events-none" style="box-shadow: inset 0 0 0 1px rgba(243,112,33,0.25)"></div>
+                    <div class="absolute inset-0 rounded-2xl pointer-events-none" style="box-shadow: inset 0 0 0 1px rgba(139,92,246,0.25)"></div>
                     <div class="flex items-center gap-4">
                         <img src="assets/images/testimonials/davis.jpg" alt="Emma Davis" class="w-12 h-12 rounded-full object-cover" loading="lazy" decoding="async" srcset="assets/images/testimonials/davis.jpg 1x, assets/images/testimonials/davis.jpg 2x" sizes="48px"/>
                         <div>
@@ -538,14 +541,14 @@
     <!-- FAQ Section -->
     <section class="px-6 py-16 bg-dark-brand">
         <div class="max-w-5xl mx-auto">
-            <h2 class="text-4xl md:text-5xl font-extrabold text-white text-center">Trex IPTV FAQ</h2>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white text-center">VibeCast IPTV FAQ</h2>
             <p class="text-lg text-gray-400 text-center mt-2 mb-10">Quick answers to the most common questions.</p>
 
             <div class="space-y-4">
                 <div class="streaming-card rounded-2xl p-5 text-left">
                     <h3 class="text-white font-semibold">Do I need special hardware?</h3>
                     <p class="text-gray-300 text-sm mt-2">
-                        No. Trex IPTV works on Smart TVs, Android, iOS, Firestick, MAG, PC and many more devices.
+                        No. VibeCast IPTV works on Smart TVs, Android, iOS, Firestick, MAG, PC and many more devices.
                         If you can install an app or use a browser, you can watch.
                     </p>
                 </div>
@@ -557,9 +560,9 @@
                     </p>
                 </div>
                 <div class="streaming-card rounded-2xl p-5 text-left">
-                    <h3 class="text-white font-semibold">How do I get support if I’m stuck?</h3>
+                    <h3 class="text-white font-semibold">How do I get support if I'm stuck?</h3>
                     <p class="text-gray-300 text-sm mt-2">
-                        You can contact our team on WhatsApp and we'll walk you through the setup
+                        You can contact our team on Telegram and we'll walk you through the setup
                         or help you troubleshoot in just a few minutes.
                     </p>
                 </div>
@@ -571,13 +574,13 @@
     <section class="px-6 py-16 bg-light-brand light-section">
         <div class="max-w-4xl mx-auto text-center">
             <h2 class="text-4xl font-bold text-white mb-6">
-                Ready to Start Streaming with Trex IPTV?
+                Ready to Start Streaming with VibeCast IPTV?
             </h2>
             <p class="text-xl text-gray-300 mb-6">
-                Join thousands of users who trust Trex IPTV for their entertainment needs.
+                Join thousands of users who trust VibeCast IPTV for their entertainment needs.
             </p>
             <div class="flex justify-center">
-                <a href="#" onclick="return false;" class="primary-gradient text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-lg hover:shadow-orange-500/25 transition-all transform hover:scale-105 primary-glow inline-block">
+                <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-gradient text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-lg hover:shadow-purple-500/25 transition-all transform hover:scale-105 primary-glow inline-block">
                     Get Started Now
                 </a>
             </div>
@@ -588,8 +591,8 @@
     <footer class="px-6 py-14 border-t divider-muted navy-bg">
         <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
             <div>
-                <h3 class="text-2xl font-extrabold text-white">Trex IPTV</h3>
-                <p class="text-gray-400 mt-3 max-w-md">Your premium destination for unlimited entertainment. Stream movies, series, and live TV anywhere with Trex IPTV.</p>
+                <h3 class="text-2xl font-extrabold text-white">VibeCast IPTV</h3>
+                <p class="text-gray-400 mt-3 max-w-md">Your premium destination for unlimited entertainment. Stream movies, series, and live TV anywhere with VibeCast IPTV.</p>
             </div>
             <div>
                 <h4 class="text-white font-semibold mb-3">Services</h4>
@@ -602,11 +605,11 @@
             </div>
             <div>
                 <h4 class="text-white font-semibold mb-3">Connect</h4>
-                <a href="#" onclick="return false;" class="primary-gradient text-white px-6 py-3 rounded-lg font-semibold primary-glow inline-block">Join Our Telegram</a>
+                <a href="https://t.me/+4e_gRLwql2E3ZDBh" target="_blank" rel="noopener noreferrer" class="primary-gradient text-white px-6 py-3 rounded-lg font-semibold primary-glow inline-block">Join Our Telegram</a>
             </div>
         </div>
         <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-gray-800 text-gray-500 text-sm text-center">
-            © 2024 Trex IPTV. All rights reserved.
+            © 2024 VibeCast IPTV. All rights reserved.
         </div>
     </footer>
 
